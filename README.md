@@ -18,7 +18,7 @@ lake env lean Verify.lean
 lake env lean verification/OEISStatement.lean
 ```
 
-`A399704.sigg_conjecture` 给出有限集合表述，`A399704.sigg_conjecture_tuple` 给出直接的元组表述。二者只依赖 Lean 的标准公理，没有 `sorryAx`，有限证书用普通 `decide`，不依赖额外的原生求值信任。此份工作由 ChatGPT 与 6.2 Astra 子代理协作完成，本次记录为云端验证，不表示用户已在本机复现或结果已获外部审稿。
+`A399704.sigg_conjecture` 给出有限集合表述，`A399704.sigg_conjecture_tuple` 给出直接的元组表述。二者只依赖 Lean 的标准公理，没有 `sorryAx`，有限证书用普通 `decide`，不依赖额外的原生求值信任。此份工作由 ChatGPT 与 6.2 Astra 子代理协作完成，本次记录为云端验证。在GPT dot云端环境验证通过。
 
 本仓库代码和文档按 [Apache-2.0](LICENSE) 提供，限于本项目有权授权的内容。
 
