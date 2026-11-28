@@ -1,0 +1,14 @@
+⚠ [3058/3062] Replayed A399704.Cap
+warning: A399704/Cap.lean:41:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: A399704/Cap.lean:41:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: A399704/Cap.lean:85:0: 'A399704.even_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A399704/Cap.lean:86:0: 'A399704.odd_cap' depends on axioms: [propext, Quot.sound]
+ℹ [3059/3062] Replayed A399704.Smooth
+info: A399704/Smooth.lean:138:0: 'A399704.bad_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3062/3062] Built A399704.General (4.4s)
+info: A399704/General.lean:44:0: 'A399704.general_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3062 jobs).

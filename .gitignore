@@ -1,0 +1,4 @@
+/lean-proof/.lake/
+__pycache__/
+*.olean
+*.ilean

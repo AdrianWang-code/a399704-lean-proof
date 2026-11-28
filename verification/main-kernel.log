@@ -1,0 +1,4 @@
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+'A399704.sigg_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.sigg_conjecture_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.FiniteCert.small_prime_free_certificate' depends on axioms: [propext, Quot.sound]

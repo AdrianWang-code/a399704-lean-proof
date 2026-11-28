@@ -1,0 +1,41 @@
+2026-11-28T15:35:33Z
+Lean (version 4.26.0, x86_64-unknown-linux-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+Lake version 5.0.0-src+d8204c9 (Lean version 4.26.0)
+e8173aad377a6d70041e5f7a5d8895ed587628f5cab243c53a18c40a1b7b6bf8  lean-toolchain
+2fc7356d5850387560796f5f71c0db0cd101909d3c182ce4ab0f781264aae5d6  lake-manifest.json
+12c579f757d332bee9ba717bc246d0c2fecab4a730a81c79f5588f1e690455f0  lakefile.toml
+f5be70ce16cac53d4386ad1354b33a9eb3d704fefe08a073b297f5a7f6240122  A399704.lean
+355e784e1a0601b65aa687e2624c2811f25ea3be9c90ec7900dca3e3708636ac  A399704/Base.lean
+a5d87143edf1487fc6e2d82e1aa4ea6caf5e36c664e5fd40b2be772178be44ab  A399704/Cap.lean
+df1c389eab765344a34f84cac303cffe31cae04469022349cc5cac141d0e8047  A399704/General.lean
+90e1c45a3a2aa1d37a38053f4c6c34956250464076b57edb623c889f0db80d53  A399704/Interpolation.lean
+d786bb4652f35f04274e45094dbf049f771a15cae8586ef4d807150099aa243e  A399704/Reduction.lean
+18a705d78f08d2179a69adc515025ddd8af7e915c7c79efe23f2bdd63cd8ad4f  A399704/Small.lean
+de743fd9f043698511c24b4d74b927fe2b8b2e90ad47ec97bdd21687cd084743  A399704/Smooth.lean
+ℹ [3059/3067] Built A399704.Small (2.4s)
+info: A399704/Small.lean:55:0: 'A399704.FiniteCert.small_prime_free_certificate' depends on axioms: [propext, Quot.sound]
+✔ [3060/3067] Built A399704.Base (3.0s)
+✔ [3061/3067] Built A399704.Interpolation (4.7s)
+ℹ [3062/3067] Built A399704.Smooth (9.1s)
+info: A399704/Smooth.lean:138:0: 'A399704.bad_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3063/3067] Built A399704.Reduction (6.7s)
+⚠ [3064/3067] Built A399704.Cap (11s)
+warning: A399704/Cap.lean:41:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: A399704/Cap.lean:41:74: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+info: A399704/Cap.lean:85:0: 'A399704.even_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A399704/Cap.lean:86:0: 'A399704.odd_cap' depends on axioms: [propext, Quot.sound]
+ℹ [3065/3067] Built A399704.General (4.0s)
+info: A399704/General.lean:44:0: 'A399704.general_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3066/3067] Built A399704 (3.7s)
+info: A399704.lean:44:0: 'A399704.sigg_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: A399704.lean:45:0: 'A399704.sigg_conjecture_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3067 jobs).
+'A399704.sigg_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.sigg_conjecture_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Both commands returned exit code 0. This directory was fresh for all eight
+project modules; only the pinned third-party package/toolchain cache was reused.
+The two Cap style linter warnings do not affect kernel checking.

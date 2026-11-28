@@ -1,0 +1,1 @@
+Passed n=3..2000: 1057 smaller sums excluded, 301 nontrivial lengths, maximum excess 27.

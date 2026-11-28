@@ -1,0 +1,11 @@
+'A399704.candidate_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.term_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.canonical_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.shape_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.minima_of_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399704.tuple_minima_of_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+A399704.tuple_minima_of_arithmetic {n : ℕ} (hn : 3 ≤ n) (ha : A399704.ArithmeticAt n) (v : Fin n → ℕ)
+  (hdist : Function.Injective v) (hpos : ∀ (i : Fin n), 0 < v i) (hdiv : ∑ i, v i ∣ ∏ i, v i) :
+  have c := A399704.canonical n (A399704.term n hn);
+  A399704.total c ≤ ∑ i, v i ∧
+    A399704.product c ≤ ∏ i, v i ∧ A399704.product c / A399704.total c ≤ (∏ i, v i) / ∑ i, v i
